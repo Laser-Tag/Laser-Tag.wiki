@@ -9,6 +9,15 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Wiki", "Wiki", "{B9E4D1D2-4
 		Weapon.md = Weapon.md
 	EndProjectSection
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Weapon", "Weapon", "{373A56AF-1BED-49C7-8673-7ABA217B1E89}"
+	ProjectSection(SolutionItems) = preProject
+		Weapon\M16.jpg = Weapon\M16.jpg
+		Weapon\M16_box.JPG = Weapon\M16_box.JPG
+		Weapon\M16_rocket_1.jpg = Weapon\M16_rocket_1.jpg
+		Weapon\M16_rocket_2.jpg = Weapon\M16_rocket_2.jpg
+		Weapon\M16_with_ruller.jpg = Weapon\M16_with_ruller.jpg
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
