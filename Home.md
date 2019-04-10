@@ -2,3 +2,4 @@
 
 This is another laser tag project based on Arduino. Built with standard chinese modules from eBay.
 
+[Weapon](Weapon)
