@@ -12,8 +12,8 @@ First of all, we need a body for our future laser tag weapon.  Also, it should b
 
 By the way, my first trial purchase was this one.
 
-[<img src="Weapon/M16_rocket_1.png" width="326" height="184" />](Weapon/A16_box.png)
-[<img src="Weapon/M16_rocket_2.png" width="326" height="184" />](Weapon/A16_with_ruller.png)
+[<img src="Weapon/M16_rocket_1.jpg" width="326" height="184" />](Weapon/M16_box.jpg)
+[<img src="Weapon/M16_rocket_2.jpg" width="326" height="184" />](Weapon/M16_with_ruller.jpg)
 
 But after when I explored and was ready to buy multiple exemplars, it was no longer available in local stores. But in other countries online stores This model was bigger and more appropriate. But other online stores in the world asking an abnormal price about it.
 
