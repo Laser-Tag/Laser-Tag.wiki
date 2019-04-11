@@ -7,7 +7,7 @@
 
 First of all, we need a body for our future laser tag weapon.  Also, it should be cheap. It means that will be kids toy weapon. I decided that I want my weapon looks real and it means - no Nerf or other crap. Finally, I buy more or less appropriate toy weapon in local online-shop. And I would say, it is hard to find a good toy weapon in a reasonable size. This one is approximately 62 centimeters long. It could be bigger, but also this size is usable.
 
-[<img src="Weapon/M16_boxed2.jpg" width="326" height="184" />](Weapon/M16_boxed2.jpg)
+[<img src="Weapon/M16_boxed.jpg" width="326" height="184" />](Weapon/M16_boxed.jpg)
 [<img src="Weapon/M16_with_ruller.jpg" width="326" height="184" />](Weapon/M16_with_ruller.jpg)
 
 By the way, my first trial purchase was this one.
