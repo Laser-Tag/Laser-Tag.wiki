@@ -5,6 +5,8 @@ VisualStudioVersion = 14.0.25420.1
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Wiki", "Wiki", "{B9E4D1D2-4345-4E1F-9239-74590B810224}"
 	ProjectSection(SolutionItems) = preProject
+		_Footer.md = _Footer.md
+		_Sidebar.md = _Sidebar.md
 		Home.md = Home.md
 		Weapon.md = Weapon.md
 	EndProjectSection
