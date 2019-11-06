@@ -4,4 +4,4 @@ This is another laser tag project based on Arduino. Built with standard chinese 
 
 [Weapon](Weapon)
 
-[Optic](optic/optic_en)
+[Optics](Optics/optics_en)
