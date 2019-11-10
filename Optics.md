@@ -6,10 +6,10 @@
 
 Overview.
 
-[<img src="thumbs/t_monocular_03.jpg"/>](thumbs/monocular_03.jpg)
-[<img src="thumbs/t_monocular_03.jpg"/>](thumbs/monocular_04.jpg)
-[<img src="thumbs/t_monocular_03.jpg"/>](thumbs/monocular_03.jpg)
-[<img src="thumbs/t_monocular_04.jpg"/>](thumbs/monocular_04.jpg)
+[<img src="optics/thumbs/t_monocular_03.jpg"/>](optics/monocular_03.jpg)
+[<img src="optics/thumbs/t_monocular_03.jpg"/>](optics/monocular_04.jpg)
+[<img src="optics/thumbs/t_monocular_03.jpg"/>](optics/monocular_03.jpg)
+[<img src="optics/thumbs/t_monocular_04.jpg"/>](optics/monocular_04.jpg)
 
 
 ### Disassembly
